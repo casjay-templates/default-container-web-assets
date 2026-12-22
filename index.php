@@ -68,6 +68,17 @@
         flex: 0 0 auto;
       }
     }
+    /* Keep cookie banner button labels on one line. */
+    .cc-window .cc-compliance {
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .cc-window .cc-compliance .cc-btn {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      min-width: 6rem;
+    }
   </style>
   <link rel="stylesheet" href="./css/hacker.css" />
   <link rel="stylesheet" href="./css/index.css" />
@@ -79,6 +90,23 @@
     async></script>
   <script src="./js/app.js" defer></script>
   <title>Welcome to REPLACE_SERVER_SOFTWARE server</title>
+  <style>
+    /* Accent colors readable on the dark background. */
+    :root {
+      --accent: #8ab4f8;
+      --accent-warm: #ffd166;
+      --accent-alt: #ff9ad5;
+    }
+    .text-accent {
+      color: var(--accent);
+    }
+    .text-accent-warm {
+      color: var(--accent-warm);
+    }
+    .text-accent-alt {
+      color: var(--accent-alt);
+    }
+  </style>
 </head>
 
 <body class="container text-center" style="align-items: center; justify-content: center">
@@ -111,7 +139,7 @@
         <div class="legal">REPLACE_COPYRIGHT_FOOTER</div>
         <!-- end legal block --->
         <!-- begin engine block --->
-        <div class="text-center" style="color: royalblue">
+        <div class="text-center text-accent">
           <br />
           Made with 💜💜💜💜💜💜 by
           <br />
@@ -126,7 +154,7 @@
         <!-- Begin last updated -->
         <br />
         <br />
-        <span style="color: skyblue"> REPLACE_LAST_UPDATED_ON_MESSAGE </span>
+        <span class="text-accent-warm"> REPLACE_LAST_UPDATED_ON_MESSAGE </span>
         <br />
         <br />
         <br />
